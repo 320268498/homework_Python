@@ -1,0 +1,7 @@
+# Результаты и отчёты Allure
+allure-results/
+allure-report/
+
+# Кэш Python и pytest
+__pycache__/
+.pytest_cache/
